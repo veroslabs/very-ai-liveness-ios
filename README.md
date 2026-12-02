@@ -101,7 +101,7 @@ verify `result.signedToken`. `scanTimeoutSeconds` is gone and
 
 ## Documentation
 
-**https://very.org/docs/liveness-sdk/ios**
+**<https://very.org/docs/liveness-sdk/ios>**
 
 ## Licenses
 
